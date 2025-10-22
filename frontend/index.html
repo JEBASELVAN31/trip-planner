@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Travel Trip Planner</title>
+    <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+<header>
+    <h1>Travel Trip Planner</h1>
+</header>
+
+<main>
+    <section class="planner">
+        <form id="trip-form">
+            <div class="row">
+                <label>Title
+                    <input type="text" id="title" required />
+                </label>
+                <label>Destination
+                    <input type="text" id="destination" placeholder="City or place" required />
+                </label>
+            </div>
+            <div class="row">
+                <label>Start
+                    <input type="date" id="start" required />
+                </label>
+                <label>End
+                    <input type="date" id="end" required />
+                </label>
+            </div>
+            <label>Notes
+                <textarea id="notes" rows="3"></textarea>
+            </label>
+            <div class="actions">
+                <button type="submit">Save Trip</button>
+                <button type="button" id="locate">Lookup Location</button>
+                <button type="button" id="weather">Get Weather</button>
+                <button type="button" id="places">Nearby Places</button>
+            </div>
+        </form>
+    </section>
+
+    <section class="columns">
+        <div>
+            <h2>Trips</h2>
+            <ul id="trip-list"></ul>
+        </div>
+        <div>
+            <h2>Location</h2>
+            <pre id="location-out" class="out"></pre>
+            <h2>Weather</h2>
+            <pre id="weather-out" class="out"></pre>
+            <h2>Places</h2>
+            <pre id="places-out" class="out"></pre>
+        </div>
+    </section>
+</main>
+
+<footer>
+    <span>Simple demo. Configure backend URL in script.</span>
+    <a href="https://open-meteo.com/" target="_blank" rel="noreferrer">Weather</a>
+    <a href="https://nominatim.org/" target="_blank" rel="noreferrer">Geocoding</a>
+    <a href="https://opentripmap.io/" target="_blank" rel="noreferrer">Places</a>
+ </footer>
+
+<script src="script.js"></script>
+</body>
+</html>
+
+
